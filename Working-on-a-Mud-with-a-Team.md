@@ -24,7 +24,21 @@ Cd's into the game dir.
 
     evennia migrate
 
-Now back up a minute. I think Adam needs to follow some advice hidden away in the default .gitignore file: 
+Next he'll try to launch evennia but it wont work. 
+
+    If you are in a game directory but is missing a settings.py file,
+    it may be because you have git-cloned an existing game directory.
+    The settings.py file is not cloned by git (it's in .gitignore)
+    since it can contain sensitive and/or server-specific information.
+    You can create a new, empty settings file with
+
+    evennia --initsettings
+
+
+On the other hand, if Adam has already customized the settings on the original OurGame then it might be better to copy that settings file.
+I don't recall if it was cloned or not by default.
+ 
+I think Adam needs to follow some advice hidden away in the default .gitignore file: 
 
     # Installation-specific.
     # For group efforts, comment out some or all of these.
