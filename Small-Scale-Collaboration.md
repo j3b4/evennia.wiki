@@ -28,6 +28,7 @@ Now back up a minute. I think Adam needs to follow some advice hidden away in th
 
 
 After running evennia migrate I had to add the following to the .gitignore:
+    
     server/__pycache__/
     server/conf/__pycache__/
     server/evennia.db3
