@@ -24,7 +24,7 @@ Cd's into the game dir.
 
     evennia migrate
 
-Now back up a minute. I think Adam needs to follow some advice hidden away in the default .gitignore file:
+Now back up a minute. I think Adam needs to follow some advice hidden away in the default .gitignore file: 
 
     # Installation-specific.
     # For group efforts, comment out some or all of these.
@@ -32,6 +32,8 @@ Now back up a minute. I think Adam needs to follow some advice hidden away in th
     server/logs/*.log.*
     web/static/*
     web/media/*
+
+Though, I think secret_settings.py should be shared privately rather than published on a public repository, which is what we did at first.
 
 
 After running evennia migrate I had to add the following to the .gitignore:
