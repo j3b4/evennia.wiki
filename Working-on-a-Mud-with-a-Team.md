@@ -49,12 +49,7 @@ I think Adam needs to follow some advice hidden away in the default .gitignore f
 
 Though, I think secret_settings.py should be shared privately rather than published on a public repository, which is what we did at first.
 
-
-After running evennia migrate I had to add the following to the .gitignore:
-    
-    server/__pycache__/
-    server/conf/__pycache__/
-    server/evennia.db3
+I also note that server/conf/settings.py is not on the default .gitignore.  So ideally it should have been cloned as well. I would check into this again because my foggy memory seems to think that didn't happen.
 
 
 
