@@ -19,7 +19,7 @@ Devi sets up an evennia environment of his own, aslo going through the first few
 
 So Devi forks OurGame from the remote git repository (adam/OurGame on GitHub for example) and creates devi/OurGame.
 
-Then clones devi/OurGame into his own evennia development environment.  
+Then Devi clones devi/OurGame into his own evennia development environment.  
 
 
 
