@@ -51,6 +51,11 @@ Though, I think secret_settings.py should be shared privately rather than publis
 
 I also note that server/conf/settings.py is not on the default .gitignore.  So ideally it should have been cloned as well. I would check into this again because my foggy memory seems to think that didn't happen.
 
+# Server Issues
+Here's a twist. Devi wants to use Adam's machine as the development environment, working in their own home directory and Evenia environment
 
+    /home/devi/muddev/OurGame
+
+We believe its possible to run both on the same server using different ports. Lets see how that goes...
 
 
