@@ -9,7 +9,18 @@ My hope is that others come and edit this page to change it from my journal to a
 
 For the purpose of the narrative I'll introduce two characters Adam the admin and Devi the developer. If things go well we can look forward to being joined by Bella the builder and Petra the player.
 
-# Problem Hosting
-Adam and Devi have decided to share a remote host. 
+# Getting started
+At first Adam installs evennia on a host and goes through all the steps of the [[Getting Started]] tutorial.
+This concludes with a working server called OurGame. It's live and Devi logs in and admires the default room, (limbo). 
+"This is nice but we could do something with this place", says Devi. Adam agrees and invites Devi to become the first developer
+of OurGame. 
+
+Devi sets up an evennia environment of his own, aslo going through the first few steps of [[Getting Started]] but instead of initializing his own "mygame" he wants a copy of OurGame to work on. 
+
+So Devi forks OurGame from the remote git repository (adam/OurGame on GitHub for example) and creates devi/OurGame.
+
+Then clones devi/OurGame into his own evennia development environment.  
+
+
 
 
