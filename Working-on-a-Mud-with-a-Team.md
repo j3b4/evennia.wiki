@@ -58,4 +58,4 @@ Here's a twist. Devi wants to use Adam's machine as the development environment,
 
 We believe its possible to run both on the same server using different ports. Lets see how that goes...
 
-
+Okay yes it works. The testing server needs its own settings.py and make sure the ports are different than any other evennia server on the same machine. So far everything seems to work.
